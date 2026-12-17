@@ -157,6 +157,10 @@ a:active {
     background-blend-mode: multiply;
 }
 
+.star-dungeon {
+    background-image: url("images/star-dungeon-bg.webp");
+}
+
 .vegetaball {
     background-image: url("images/vegetaball-bg.webp");
 }
