@@ -262,6 +262,10 @@ a:active {
     padding: 30px 10% 50px;
 }
 
+.text-section p {
+    max-width: 46em;
+}
+
 .text-section + .text-section {
     padding-top: 0;
 }
