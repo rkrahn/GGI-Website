@@ -1,81 +1,113 @@
 <!DOCTYPE html>
-<html lang="EN">
+<html lang="en">
 
 <head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
 	<title>Gamma Games Interactive</title>
-	<link rel="stylesheet" type="text/css" href="./style.css">
+	<meta name="description"
+		content="Gamma Games Interactive is an independent game studio from British Columbia. Play Vegetaball, Null Space, French Fry Game and Project Jet Club.">
+
+	<!-- Link previews (Discord, social media). Absolute URLs are required here: switch them to
+	     https://gammagamesinteractive.com/ once the custom domain is pointed at GitHub Pages. -->
+	<meta property="og:type" content="website">
+	<meta property="og:site_name" content="Gamma Games Interactive">
+	<meta property="og:title" content="Gamma Games Interactive">
+	<meta property="og:description"
+		content="An independent game studio from British Columbia. Play Vegetaball, Null Space, French Fry Game and Project Jet Club.">
+	<meta property="og:url" content="https://rkrahn.github.io/GGI-Website/">
+	<meta property="og:image" content="https://rkrahn.github.io/GGI-Website/images/og-image.png">
+	<meta property="og:image:width" content="1200">
+	<meta property="og:image:height" content="630">
+	<meta name="twitter:card" content="summary_large_image">
+	<meta name="theme-color" content="#ff7f00">
+
+	<link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
+	<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+	<link rel="preload" href="fonts/TheBoldFont.woff2" as="font" type="font/woff2" crossorigin>
+	<link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-	<div class="navbar">
-		<div class="name"><img src="images/ggi_mini_logo.svg" alt="GGI Mini Logo" width="30px" height="30px" />
-			<!-- <span>Gamma Games Interactive</span> -->
+	<nav class="navbar">
+		<a class="home-link" href="#top" aria-label="Back to top">
+			<img src="images/ggi_mini_logo.svg" alt="" width="30" height="30">
+		</a>
+		<div class="menu">
+			<a href="#games">Games</a>
+			<a href="#about">About Us</a>
+			<a href="https://discord.com/invite/6BA6En9" target="_blank" rel="noopener">Discord</a>
 		</div>
-		<div class="menu"><a href="#Games">Games</a> <a href="#About">About Us</a> <a href="https://discord.com/invite/6BA6En9">Discord</a></div>
-	</div>
-	<div class="container">
-		<div class="section" id="header">
-			<img src="images/ggi_logo.png" alt="GGI Logo" width="40%" />
-		</div>
-		<div class="section" id="Games">
-			<div class="game vegetaball">
+	</nav>
+
+	<main id="top">
+		<header class="hero">
+			<h1><img src="images/ggi_logo.png" alt="Gamma Games Interactive" width="1128" height="689"></h1>
+		</header>
+
+		<section id="games" aria-label="Our games">
+			<article class="game vegetaball">
 				<div class="logo">
-					<img src="images/crew-1.webp" alt="Vegetaball Logo">
+					<img src="images/crew-1.webp" alt="Vegetaball" width="1024" height="659" loading="lazy">
 				</div>
 				<div class="info">
 					<p>Jump into the world of Veggie Sports, where regular everyday vegetables gain psychic abilities,
 						and pump it up in the VEGEDOME!</p>
-					<a href="https://store.steampowered.com/app/850880/Vegetaball/" class="button" target="_blank">
-						<h3>Play Now!</h3>
-					</a>
+					<a href="https://store.steampowered.com/app/850880/Vegetaball/" class="button" target="_blank"
+						rel="noopener">Get it on Steam</a>
 				</div>
-			</div>
-			<div class="game null-space">
+			</article>
+
+			<article class="game null-space">
 				<div class="logo">
-					<img src="images/null-space-logo-1.webp" alt="Null Space Logo">
+					<img src="images/null-space-logo-1.webp" alt="Null Space" width="861" height="165" loading="lazy">
 				</div>
 				<div class="info">
 					<p>An endless top-down wave shooter made in 24 hours.</p>
-					<a href="http://download.gammagamesinteractive.com/games/Null_Space.zip" class="button"
-						target="_blank">
-						<h3>Play Now!</h3>
-					</a>
+					<a href="https://rakarius.itch.io/null-space" class="button" target="_blank" rel="noopener">Play on
+						itch.io</a>
 				</div>
-			</div>
-			<div class="game ffg">
+			</article>
+
+			<article class="game ffg">
 				<div class="logo">
-					<img src="images/ffg-logo.png" alt="FFG Logo">
+					<img src="images/ffg-logo.webp" alt="French Fry Game" width="1000" height="500" loading="lazy">
 				</div>
 				<div class="info">
 					<p>Keep your fries away from them birds!</p>
-					<a href="https://rakarius.itch.io/french-fry-game" class="button" target="_blank">
-						<h3>Play Now!</h3>
-					</a>
+					<a href="https://rakarius.itch.io/french-fry-game" class="button" target="_blank"
+						rel="noopener">Play on itch.io</a>
 				</div>
-			</div>
-			<div class="game pjc">
+			</article>
+
+			<article class="game pjc">
 				<div class="logo">
-					<img src="images/pjc-logo.png" alt="PJC Logo">
+					<img src="images/pjc-logo.webp" alt="Project Jet Club" width="1000" height="263" loading="lazy">
 				</div>
 				<div class="info">
 					<p>Dodge the asteroids and see how fast you can go!</p>
-					<a href="https://rakarius.itch.io/project-jet-club" class="button" target="_blank">
-						<h3>Play Now!</h3>
-					</a>
+					<a href="https://rakarius.itch.io/project-jet-club" class="button" target="_blank"
+						rel="noopener">Play on itch.io</a>
 				</div>
-			</div>
-		</div>
-		<div class="section">
-			<h1 id="About">About Us</h1>
+			</article>
+		</section>
+
+		<section id="about" class="text-section">
+			<h2>About Us</h2>
 			<p>Gamma Games Interactive is an independent game development company based in beautiful British Columbia.
 			</p>
-		</div>
-		<br>
-	</div>
-	<div class="footer">
+		</section>
+	</main>
+
+	<footer class="footer">
+		<p class="social">
+			<a href="https://store.steampowered.com/app/850880/Vegetaball/" target="_blank" rel="noopener">Steam</a>
+			<a href="https://rakarius.itch.io/" target="_blank" rel="noopener">itch.io</a>
+			<a href="https://discord.com/invite/6BA6En9" target="_blank" rel="noopener">Discord</a>
+		</p>
 		<p>&copy; 2026 Gamma Games Interactive Inc. All rights reserved. All trademarks are the property of their
 			respective owners.</p>
-	</div>
+	</footer>
 </body>
 
 </html>
