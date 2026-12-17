@@ -186,8 +186,52 @@ a:active {
     width: 100%;
 }
 
-.info p {
+.info p,
+.info li {
     text-shadow: 0 1px 4px rgba(0, 0, 0, 0.8);
+}
+
+.info .tagline {
+    font-family: 'The Bold Font', sans-serif;
+    font-size: 24px;
+    line-height: 1.15;
+    margin-bottom: 0;
+}
+
+.highlights {
+    display: inline-block;
+    margin: 0 0 12px;
+    padding-left: 1.2em;
+    text-align: left;
+    font-size: 18px;
+}
+
+.highlights li::marker {
+    color: var(--ggi-orange);
+}
+
+.platforms {
+    font-size: 15px;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    opacity: 0.85;
+}
+
+.buttons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+}
+
+.button.button-secondary {
+    background-color: rgba(0, 0, 0, 0.45);
+    box-shadow: inset 0 0 0 2px #ffffff;
+}
+
+.button.button-secondary:hover,
+.button.button-secondary:focus-visible {
+    background-color: rgba(0, 0, 0, 0.7);
 }
 
 .button {
@@ -218,6 +262,47 @@ a:active {
     padding: 30px 10% 50px;
 }
 
+.text-section p {
+    max-width: 46em;
+}
+
+.text-section + .text-section {
+    padding-top: 0;
+}
+
+.text-section .button {
+    font-size: 18px;
+}
+
+.email-address {
+    margin-top: -6px;
+    font-size: 18px;
+}
+
+.contact-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.contact-links a {
+    padding: 8px 18px;
+    border: 2px solid var(--ggi-orange);
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.contact-links a:link,
+.contact-links a:visited {
+    color: var(--text);
+}
+
+.contact-links a:hover {
+    background-color: var(--ggi-orange);
+    color: #ffffff;
+}
+
 /* ---------- Footer ---------- */
 
 .footer {
@@ -227,13 +312,6 @@ a:active {
     text-align: center;
     color: #bbb;
     padding: 20px 10%;
-}
-
-.footer .social {
-    display: flex;
-    justify-content: center;
-    gap: 20px;
-    font-size: 16px;
 }
 
 /* ---------- Small screens ---------- */
@@ -260,8 +338,27 @@ a:active {
         max-width: 420px;
     }
 
+    .info .tagline {
+        font-size: 20px;
+    }
+
+    .highlights {
+        font-size: 16px;
+    }
+
     .menu {
-        font-size: 17px;
-        gap: 12px;
+        font-size: 16px;
+        gap: 10px;
+    }
+}
+
+@media (max-width: 380px) {
+    .navbar {
+        padding: 0 3%;
+    }
+
+    .menu {
+        font-size: 14px;
+        gap: 8px;
     }
 }
