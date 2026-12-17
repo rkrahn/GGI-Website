@@ -186,8 +186,52 @@ a:active {
     width: 100%;
 }
 
-.info p {
+.info p,
+.info li {
     text-shadow: 0 1px 4px rgba(0, 0, 0, 0.8);
+}
+
+.info .tagline {
+    font-family: 'The Bold Font', sans-serif;
+    font-size: 24px;
+    line-height: 1.15;
+    margin-bottom: 0;
+}
+
+.highlights {
+    display: inline-block;
+    margin: 0 0 12px;
+    padding-left: 1.2em;
+    text-align: left;
+    font-size: 18px;
+}
+
+.highlights li::marker {
+    color: var(--ggi-orange);
+}
+
+.platforms {
+    font-size: 15px;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    opacity: 0.85;
+}
+
+.buttons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+}
+
+.button.button-secondary {
+    background-color: rgba(0, 0, 0, 0.45);
+    box-shadow: inset 0 0 0 2px #ffffff;
+}
+
+.button.button-secondary:hover,
+.button.button-secondary:focus-visible {
+    background-color: rgba(0, 0, 0, 0.7);
 }
 
 .button {
@@ -288,6 +332,14 @@ a:active {
 
     .logo {
         max-width: 420px;
+    }
+
+    .info .tagline {
+        font-size: 20px;
+    }
+
+    .highlights {
+        font-size: 16px;
     }
 
     .menu {
