@@ -101,12 +101,36 @@ a:active {
 
 .home-link {
     display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+}
+
+.brand {
+    font-family: 'The Bold Font', sans-serif;
+    font-size: 20px;
+}
+
+.home-link:link .brand,
+.home-link:visited .brand {
+    color: #ffffff;
 }
 
 .menu {
     display: flex;
+    align-items: center;
     gap: 15px;
     font-size: 20px;
+}
+
+.menu .nav-button {
+    padding: 4px 12px;
+    border-radius: 8px;
+    background-color: var(--ggi-grey);
+}
+
+.menu .nav-button:hover {
+    background-color: #000000;
 }
 
 .menu a {
@@ -130,7 +154,7 @@ a:active {
 
 .hero {
     text-align: center;
-    padding: 50px 20px;
+    padding: 40px 20px 50px;
 }
 
 .hero h1 {
@@ -138,8 +162,14 @@ a:active {
 }
 
 .hero img {
-    width: 40%;
-    min-width: 260px;
+    width: 30%;
+    min-width: 240px;
+    max-width: 420px;
+}
+
+.hero-tagline {
+    font-size: 24px;
+    margin: 18px 0 24px;
 }
 
 /* ---------- Games ---------- */
@@ -148,8 +178,8 @@ a:active {
     display: flex;
     align-items: center;
     gap: 5%;
-    min-height: 450px;
-    padding: 50px 10%;
+    min-height: 520px;
+    padding: 60px 10%;
     text-align: center;
     background-size: cover;
     background-position: center;
@@ -189,6 +219,19 @@ a:active {
 .info p,
 .info li {
     text-shadow: 0 1px 4px rgba(0, 0, 0, 0.8);
+}
+
+.eyebrow {
+    display: inline-block;
+    margin: 0 0 6px;
+    padding: 3px 12px;
+    border-radius: 999px;
+    background-color: var(--ggi-orange);
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
 }
 
 .info .tagline {
@@ -256,6 +299,81 @@ a:active {
     background-color: var(--ggi-orange-hover);
 }
 
+/* ---------- More games ---------- */
+
+.more-games {
+    padding: 50px 10% 20px;
+}
+
+.more-games h2 {
+    margin-top: 0;
+}
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 28px;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    border-radius: 14px;
+    background-color: #242526;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.45);
+}
+
+.card-art {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    aspect-ratio: 16 / 9;
+    min-height: 0;
+    overflow: hidden;
+    padding: 7% 14%;
+    background-size: cover;
+    background-position: center;
+    background-color: #7b7b7b;
+    background-blend-mode: multiply;
+}
+
+.card-art img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.card-body {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 18px 22px 22px;
+}
+
+.card-body p {
+    margin: 0 0 10px;
+}
+
+.card-body .platforms {
+    margin-top: auto;
+    padding-top: 4px;
+}
+
+/* ---------- About and Contact ---------- */
+
+.info-sections {
+    display: grid;
+    grid-template-columns: 3fr 2fr;
+    gap: 6%;
+    padding: 30px 10% 50px;
+}
+
+.info-sections .text-section {
+    padding: 0;
+}
+
 /* ---------- Text sections ---------- */
 
 .text-section {
@@ -316,7 +434,30 @@ a:active {
 
 /* ---------- Small screens ---------- */
 
+@media (max-width: 960px) {
+    .info-sections {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+}
+
 @media (max-width: 768px) {
+    .card-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .more-games {
+        padding: 40px 6% 10px;
+    }
+
+    .brand {
+        display: none;
+    }
+
+    .hero-tagline {
+        font-size: 20px;
+    }
+
     html {
         font-size: 18px;
     }

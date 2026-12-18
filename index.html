@@ -33,41 +33,35 @@
 
 <body>
 	<nav class="navbar">
-		<a class="home-link" href="#top" aria-label="Back to top">
+		<a class="home-link" href="#top" aria-label="Gamma Games Interactive, back to top">
 			<img src="images/ggi_mini_logo.svg" alt="" width="30" height="30">
 		</a>
 		<div class="menu">
 			<a href="#games">Games</a>
 			<a href="#about">About</a>
 			<a href="#contact">Contact</a>
-			<a href="https://discord.com/invite/6BA6En9" target="_blank" rel="noopener">Discord</a>
+			<a class="nav-button" href="https://discord.com/invite/6BA6En9" target="_blank" rel="noopener">Discord</a>
 		</div>
 	</nav>
 
 	<main id="top">
 		<header class="hero">
 			<h1><img src="images/ggi_logo.png" alt="Gamma Games Interactive" width="1128" height="689"></h1>
+			<p class="hero-tagline">Indie games from beautiful British Columbia.</p>
+			<div class="buttons">
+				<a class="button" href="#games">See our games</a>
+				<a class="button button-secondary" href="https://discord.com/invite/6BA6En9" target="_blank"
+					rel="noopener">Join our Discord</a>
+			</div>
 		</header>
 
 		<section id="games" aria-label="Our games">
-			<article class="game star-dungeon">
-				<div class="logo">
-					<img src="images/star-dungeon-logo.webp" alt="Star Dungeon" width="894" height="596" loading="lazy">
-				</div>
-				<div class="info">
-					<p>A roguelike dungeon crawler set in a sci-fantasy universe. Try your luck to conquer the dungeon,
-						retrieve the artifact, and make it out alive!</p>
-					<p class="platforms">Play in your browser</p>
-					<a href="https://rakarius.itch.io/star-dungeon" class="button" target="_blank" rel="noopener">Play on
-						itch.io</a>
-				</div>
-			</article>
-
 			<article class="game vegetaball">
 				<div class="logo">
 					<img src="images/crew-1.webp" alt="Vegetaball" width="1024" height="659" loading="lazy">
 				</div>
 				<div class="info">
+					<p class="eyebrow">Featured game</p>
 					<p class="tagline">Psychic powers, vegetables and sports collide.</p>
 					<p>Pick one of 11 psychic veggie athletes, from crying onions to baked potatoes, and battle it out in
 						full-contact, physics-based online matches in the VEGEDOME.</p>
@@ -86,68 +80,81 @@
 				</div>
 			</article>
 
-			<article class="game null-space">
-				<div class="logo">
-					<img src="images/null-space-logo-1.webp" alt="Null Space" width="861" height="165" loading="lazy">
+			<div class="more-games">
+				<h2>More Games</h2>
+				<div class="card-grid">
+					<article class="card">
+						<div class="card-art star-dungeon">
+							<img src="images/star-dungeon-logo.webp" alt="Star Dungeon" width="894" height="596" loading="lazy">
+						</div>
+						<div class="card-body">
+							<p>A roguelike dungeon crawler set in a sci-fantasy universe. Try your luck to conquer the dungeon,
+								retrieve the artifact, and make it out alive!</p>
+							<p class="platforms">Play in your browser</p>
+							<a href="https://rakarius.itch.io/star-dungeon" class="button" target="_blank" rel="noopener">Play on itch.io</a>
+						</div>
+					</article>
+					<article class="card">
+						<div class="card-art null-space">
+							<img src="images/null-space-logo-1.webp" alt="Null Space" width="861" height="165" loading="lazy">
+						</div>
+						<div class="card-body">
+							<p>An endless top-down wave shooter made in 24 hours.</p>
+							<p class="platforms">Windows &middot; Download</p>
+							<a href="https://rakarius.itch.io/null-space" class="button" target="_blank" rel="noopener">Download on itch.io</a>
+						</div>
+					</article>
+					<article class="card">
+						<div class="card-art ffg">
+							<img src="images/ffg-logo.webp" alt="French Fry Game" width="1000" height="500" loading="lazy">
+						</div>
+						<div class="card-body">
+							<p>Keep your fries away from them birds!</p>
+							<p class="platforms">Play in your browser</p>
+							<a href="https://rakarius.itch.io/french-fry-game" class="button" target="_blank" rel="noopener">Play on itch.io</a>
+						</div>
+					</article>
+					<article class="card">
+						<div class="card-art pjc">
+							<img src="images/pjc-logo.webp" alt="Project Jet Club" width="1000" height="263" loading="lazy">
+						</div>
+						<div class="card-body">
+							<p>Dodge the asteroids and see how fast you can go!</p>
+							<p class="platforms">Play in your browser</p>
+							<a href="https://rakarius.itch.io/project-jet-club" class="button" target="_blank" rel="noopener">Play on itch.io</a>
+						</div>
+					</article>
 				</div>
-				<div class="info">
-					<p>An endless top-down wave shooter made in 24 hours.</p>
-					<p class="platforms">Windows &middot; Download</p>
-					<a href="https://rakarius.itch.io/null-space" class="button" target="_blank" rel="noopener">Download
-						on itch.io</a>
-				</div>
-			</article>
-
-			<article class="game ffg">
-				<div class="logo">
-					<img src="images/ffg-logo.webp" alt="French Fry Game" width="1000" height="500" loading="lazy">
-				</div>
-				<div class="info">
-					<p>Keep your fries away from them birds!</p>
-					<p class="platforms">Play in your browser</p>
-					<a href="https://rakarius.itch.io/french-fry-game" class="button" target="_blank"
-						rel="noopener">Play on itch.io</a>
-				</div>
-			</article>
-
-			<article class="game pjc">
-				<div class="logo">
-					<img src="images/pjc-logo.webp" alt="Project Jet Club" width="1000" height="263" loading="lazy">
-				</div>
-				<div class="info">
-					<p>Dodge the asteroids and see how fast you can go!</p>
-					<p class="platforms">Play in your browser</p>
-					<a href="https://rakarius.itch.io/project-jet-club" class="button" target="_blank"
-						rel="noopener">Play on itch.io</a>
-				</div>
-			</article>
+			</div>
 		</section>
 
-		<section id="about" class="text-section">
-			<h2>About Us</h2>
-			<p>Gamma Games Interactive is an independent game studio from beautiful British Columbia, made up of three
-				friends who've been making games together for most of their lives.</p>
-			<p>We met in school around 2000, when we were still very young, and started making games together in the
-				Game Maker 8 days, calling ourselves Gamma Games long before it meant anything official. In 2011 we
-				switched to Unity and began to think about publishing for real.</p>
-			<p>By 2016 we were seriously thinking about turning it into a company, and in 2017 we set ourselves one
-				simple goal: make a dollar from a game. Early in 2018 we won a hackathon, used the prize money to
-				incorporate, and published our first commercial game, <i>Vegetaball</i>.</p>
-			<p>We're still the same group of friends, still making the kinds of games we'd want to play.</p>
-		</section>
+		<div class="info-sections">
+			<section id="about" class="text-section">
+				<h2>About Us</h2>
+				<p>Gamma Games Interactive is an independent game studio from beautiful British Columbia, made up of three
+					friends who've been making games together for most of their lives.</p>
+				<p>We met in school around 2000, when we were still very young, and started making games together in the
+					Game Maker 8 days, calling ourselves Gamma Games long before it meant anything official. In 2011 we
+					switched to Unity and began to think about publishing for real.</p>
+				<p>By 2016 we were seriously thinking about turning it into a company, and in 2017 we set ourselves one
+					simple goal: make a dollar from a game. Early in 2018 we won a hackathon, used the prize money to
+					incorporate, and published our first commercial game, <i>Vegetaball</i>.</p>
+				<p>We're still the same group of friends, still making the kinds of games we'd want to play.</p>
+			</section>
 
-		<section id="contact" class="text-section">
-			<h2>Contact</h2>
-			<p>Questions, press, or just want to say hi? We'd love to hear from you.</p>
-			<p><a class="button" href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#99;&#111;&#110;&#116;&#97;&#99;&#116;&#64;&#103;&#97;&#109;&#109;&#97;&#103;&#97;&#109;&#101;&#115;&#105;&#110;&#116;&#101;&#114;&#97;&#99;&#116;&#105;&#118;&#101;&#46;&#99;&#111;&#109;">Email us</a></p>
-			<p class="email-address"><a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#99;&#111;&#110;&#116;&#97;&#99;&#116;&#64;&#103;&#97;&#109;&#109;&#97;&#103;&#97;&#109;&#101;&#115;&#105;&#110;&#116;&#101;&#114;&#97;&#99;&#116;&#105;&#118;&#101;&#46;&#99;&#111;&#109;">&#99;&#111;&#110;&#116;&#97;&#99;&#116;&#64;<wbr>&#103;&#97;&#109;&#109;&#97;&#103;&#97;&#109;&#101;&#115;&#105;&#110;&#116;&#101;&#114;&#97;&#99;&#116;&#105;&#118;&#101;&#46;&#99;&#111;&#109;</a></p>
-			<p>You can also find us on:</p>
-			<p class="contact-links">
-				<a href="https://discord.com/invite/6BA6En9" target="_blank" rel="noopener">Discord</a>
-				<a href="https://rakarius.itch.io/" target="_blank" rel="noopener">itch.io</a>
-				<a href="https://store.steampowered.com/app/850880/Vegetaball/" target="_blank" rel="noopener">Steam</a>
-			</p>
-		</section>
+			<section id="contact" class="text-section">
+				<h2>Contact</h2>
+				<p>Questions, press, or just want to say hi? We'd love to hear from you.</p>
+				<p><a class="button" href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#99;&#111;&#110;&#116;&#97;&#99;&#116;&#64;&#103;&#97;&#109;&#109;&#97;&#103;&#97;&#109;&#101;&#115;&#105;&#110;&#116;&#101;&#114;&#97;&#99;&#116;&#105;&#118;&#101;&#46;&#99;&#111;&#109;">Email us</a></p>
+				<p class="email-address"><a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#99;&#111;&#110;&#116;&#97;&#99;&#116;&#64;&#103;&#97;&#109;&#109;&#97;&#103;&#97;&#109;&#101;&#115;&#105;&#110;&#116;&#101;&#114;&#97;&#99;&#116;&#105;&#118;&#101;&#46;&#99;&#111;&#109;">&#99;&#111;&#110;&#116;&#97;&#99;&#116;&#64;<wbr>&#103;&#97;&#109;&#109;&#97;&#103;&#97;&#109;&#101;&#115;&#105;&#110;&#116;&#101;&#114;&#97;&#99;&#116;&#105;&#118;&#101;&#46;&#99;&#111;&#109;</a></p>
+				<p>You can also find us on:</p>
+				<p class="contact-links">
+					<a href="https://discord.com/invite/6BA6En9" target="_blank" rel="noopener">Discord</a>
+					<a href="https://rakarius.itch.io/" target="_blank" rel="noopener">itch.io</a>
+					<a href="https://store.steampowered.com/app/850880/Vegetaball/" target="_blank" rel="noopener">Steam</a>
+				</p>
+			</section>
+		</div>
 	</main>
 
 	<footer class="footer">
